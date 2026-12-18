@@ -1,0 +1,66 @@
+{
+  "demo_pid": {
+    "steady_error_m": 0.02459348380288326,
+    "overshoot_pct": 7.671232343272871,
+    "settling_time_s": 5.26,
+    "max_tilt_deg": 18.12131521543566,
+    "clipped_fraction": 0.0,
+    "failed": false
+  },
+  "demo_pd": {
+    "steady_error_m": 0.06706831751252139,
+    "overshoot_pct": 5.102153495911788,
+    "settling_time_s": 4.665000000000001,
+    "max_tilt_deg": 16.942032381122655,
+    "clipped_fraction": 0.0,
+    "failed": false
+  },
+  "margins": {
+    "Attitude (inner)": {
+      "gain_crossover_rad_s": 16.830861718387922,
+      "phase_margin_deg": 44.841615771207444,
+      "gain_margin_up_db": null,
+      "gain_margin_down_db": 33.97940268789163,
+      "delay_margin_ms": 46.499926754596835,
+      "peak_sensitivity": 1.490408049860404
+    },
+    "Altitude": {
+      "gain_crossover_rad_s": 7.2810238767450475,
+      "phase_margin_deg": 62.17548634010237,
+      "gain_margin_up_db": null,
+      "gain_margin_down_db": 43.835769152216386,
+      "delay_margin_ms": 149.04043291623773,
+      "peak_sensitivity": 1.1772183800055924
+    },
+    "Position (outer)": {
+      "gain_crossover_rad_s": 5.5701732844575,
+      "phase_margin_deg": 69.00011617568745,
+      "gain_margin_up_db": 12.186283504503326,
+      "gain_margin_down_db": 32.14715145429126,
+      "delay_margin_ms": 216.20139087677114,
+      "peak_sensitivity": 1.503617084462075
+    }
+  },
+  "monte_carlo": {
+    "PID (with integral)": {
+      "flights": 200,
+      "failure_rate_pct": 1.5,
+      "steady_error_median_m": 0.025712733659331542,
+      "steady_error_p95_m": 0.03451670608552642,
+      "overshoot_median_pct": 6.315241979240316,
+      "settling_median_s": 5.415,
+      "max_tilt_p95_deg": 21.42501022145186,
+      "clipped_fraction_mean": 0.01671889458921679
+    },
+    "PD (no integral)": {
+      "flights": 200,
+      "failure_rate_pct": 1.5,
+      "steady_error_median_m": 0.12361307114045067,
+      "steady_error_p95_m": 0.3132063999041261,
+      "overshoot_median_pct": 4.2903979315033425,
+      "settling_median_s": 3.06,
+      "max_tilt_p95_deg": 20.437047334919857,
+      "clipped_fraction_mean": 0.015997475305911838
+    }
+  }
+}
